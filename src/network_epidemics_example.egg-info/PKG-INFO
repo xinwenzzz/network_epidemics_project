@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: network-epidemics-example
+Version: 0.1.0
+Summary: A reproducible study of network heterogeneity and stochastic SIR spreading
+Requires-Python: >=3.10
+Requires-Dist: numpy<3,>=1.24
+Requires-Dist: pandas<3,>=2
+Requires-Dist: networkx<4,>=3.2
+Requires-Dist: matplotlib<4,>=3.7
+Provides-Extra: notebooks
+Requires-Dist: nbformat<6,>=5.9; extra == "notebooks"
+Requires-Dist: nbclient<1,>=0.10; extra == "notebooks"
+Requires-Dist: ipykernel<7,>=6.25; extra == "notebooks"
+Requires-Dist: jupyterlab<5,>=4; extra == "notebooks"
