@@ -1,0 +1,10 @@
+# Exact direct versions used for the delivered example.
+# Python 3.12.11 on Windows; not a complete transitive lockfile.
+numpy==2.0.1
+pandas==2.3.3
+networkx==3.5
+matplotlib==3.10.6
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.30.1
+jupyter_client==8.6.3
